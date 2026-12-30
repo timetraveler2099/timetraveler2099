@@ -33,6 +33,7 @@ While anchored in **2026**, I build clean, local-first security launchers, inspe
 
 | Project | Sector | Transmission Brief |
 | :--- | :--- | :--- |
+| **[protocol-2027](https://github.com/timetraveler2099/protocol-2027)** | `AI Manifesto & Safety` | **🚨 FLAGSHIP TRANSMISSION:** 20-Article 2027 AI Survival Manifesto from Year 2099 — featuring a zero-dependency Python cascade simulator, SHA-256 signatory ledger & [live web console](https://timetraveler2099.github.io/protocol-2027/). |
 | **[digital-forensics-hub](https://github.com/timetraveler2099/digital-forensics-hub)** | `Digital Forensics` | Local, zero-port PyQt6 desktop launcher unifying **33 Linux & Kali digital forensics tools** across 7 categories with ready-to-edit commands. |
 | **[clash-match-web](https://github.com/timetraveler2099/clash-match-web)** | `Game Systems` | Web portal, support hub, and documentation for *Clash Match: Royal Puzzle*. |
 | **[mycity-destek](https://github.com/timetraveler2099/mycity-destek)** | `Game Systems` | Support and privacy portal for *My City: New Horizon*. |
