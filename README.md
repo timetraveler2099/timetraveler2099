@@ -2,9 +2,9 @@
 
 ![play4game — Time Traveler from 2099](assets/banner.svg)
 
-[![Origin](https://img.shields.io/badge/ORIGIN-YEAR%202099-00f5d4?style=for-the-badge&labelColor=0d1117)](https://github.com/muthisansiklopedi)
-[![Division](https://img.shields.io/badge/DIVISION-CHRONOSEC-d2843c?style=for-the-badge&labelColor=0d1117)](https://github.com/muthisansiklopedi)
-[![Timeline](https://img.shields.io/badge/TIMELINE-%23404%20ACTIVE-5fd3a6?style=for-the-badge&labelColor=0d1117)](https://github.com/muthisansiklopedi)
+[![Origin](https://img.shields.io/badge/ORIGIN-YEAR%202099-00f5d4?style=for-the-badge&labelColor=0d1117)](https://github.com/timetraveler2099)
+[![Division](https://img.shields.io/badge/DIVISION-CHRONOSEC-d2843c?style=for-the-badge&labelColor=0d1117)](https://github.com/timetraveler2099)
+[![Timeline](https://img.shields.io/badge/TIMELINE-%23404%20ACTIVE-5fd3a6?style=for-the-badge&labelColor=0d1117)](https://github.com/timetraveler2099)
 
 </div>
 
@@ -33,10 +33,10 @@ While anchored in **2026**, I build clean, local-first security launchers, inspe
 
 | Project | Sector | Transmission Brief |
 | :--- | :--- | :--- |
-| **[adli-bilisim-merkezi](https://github.com/muthisansiklopedi/adli-bilisim-merkezi)** | `Digital Forensics` | Local, zero-port PyQt6 desktop launcher unifying **33 Linux & Kali digital forensics tools** across 7 categories with ready-to-edit commands. |
-| **[clash-match-web](https://github.com/muthisansiklopedi/clash-match-web)** | `Game Systems` | Web portal, support hub, and documentation for *Clash Match: Royal Puzzle*. |
-| **[mycity-destek](https://github.com/muthisansiklopedi/mycity-destek)** | `Game Systems` | Support and privacy portal for *My City: New Horizon*. |
-| **[needback](https://github.com/muthisansiklopedi/needback)** | `Experiments` | Lightweight Python utility experiment. |
+| **[adli-bilisim-merkezi](https://github.com/timetraveler2099/adli-bilisim-merkezi)** | `Digital Forensics` | Local, zero-port PyQt6 desktop launcher unifying **33 Linux & Kali digital forensics tools** across 7 categories with ready-to-edit commands. |
+| **[clash-match-web](https://github.com/timetraveler2099/clash-match-web)** | `Game Systems` | Web portal, support hub, and documentation for *Clash Match: Royal Puzzle*. |
+| **[mycity-destek](https://github.com/timetraveler2099/mycity-destek)** | `Game Systems` | Support and privacy portal for *My City: New Horizon*. |
+| **[needback](https://github.com/timetraveler2099/needback)** | `Experiments` | Lightweight Python utility experiment. |
 
 ---
 
